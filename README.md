@@ -18,9 +18,9 @@ To run this project, you need **Python 3.x** and the following libraries:
 bash
 pip install numpy matplotlib sympy
 
-```**
+```
 # 📂 Project Structure
-**```
+```**
 Soft_Computing/
 ├──CodeBaiTap
 │   ├── config.py           # Configuration (Learning rate, Max iter, etc.)
