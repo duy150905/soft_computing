@@ -14,5 +14,30 @@ The repository includes Python implementations of the following algorithms:
 ## 🛠 Prerequisites
 To run this project, you need **Python 3.x** and the following libraries:
 
-```bash
+# bash
 pip install numpy matplotlib sympy
+
+# 📂 Project Structure
+Soft_Computing/
+├──CodeBaiTap
+│   ├── config.py           # Configuration (Learning rate, Max iter, etc.)
+|   ├── rastrigin_func.py   # Rastrigin function, Gradient logic
+|   ├── vedpthi.py          # Drawing graph
+|   ├── solver.py           # Gradient Descen Logic
+|   └── main.py
+├── Codebaitap1/
+│   ├── config.py           # Configuration (Learning rate, Max iter, etc.)
+│   ├── rastrigin_func.py   # Rastrigin function, Gradient, and Hessian logic
+│   ├── vedothi.py          # Drawing graph
+│   ├── Adagrad/
+│   │   ├── main.py
+│   │   └── solver.py       # Adagrad algorithm logic
+│   ├── Adam/
+│   │   ├── main.py         
+│   │   └── solver.py       # Adam algorithm logic
+│   ├── Newton/
+│   │   ├── main.py
+│   │   └── solver.py       # Newton algorithm logic
+│   └── Momentum/
+│       ├── main.py
+│       └── solver.py       # Momentum algorithm logic
