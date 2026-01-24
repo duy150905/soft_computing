@@ -8,17 +8,17 @@ def run_gradient_descent(start_point):
     alpha = config.a
     epsilon = config.E
     max_iter = config.MAX_ITER
+
     history = []
-    history.append(value(current_x))
-    #3 cái ở trên để đỡ ghi config.... cho đỡ rối
-    step_count = 0
+    history.append(value(current_x)) #lịch sử để vẽ
+    step_count = 0 #đếm số bước
     
     for i in range(max_iter):
         grad = gradient_vector(current_x)
         grad_norm = np.linalg.norm(grad)
         if grad_norm < epsilon:
             break
-        current_x = current_x - alpha * grad
+        current_x = current_x - alpha * grad #cập nhật vị trí
         step_count += 1
         history.append(value(current_x))
 
