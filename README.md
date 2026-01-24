@@ -14,8 +14,8 @@ The repository includes Python implementations of the following algorithms:
 ## 🛠 Prerequisites
 To run this project, you need **Python 3.x** and the following libraries:
 
-```
 bash
+```
 pip install numpy matplotlib sympy
 
 ```
